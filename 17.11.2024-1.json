@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Olson",
+    "age": 92,
+    "address": {
+        "street": "Cheryl Mountains",
+        "city": "Rossburgh",
+        "state": "California",
+        "zip": "58677"
+    },
+    "contact": {
+        "phone": "001-598-231-1526x994",
+        "servicePhone": "800961830"
+    },
+    "birthday": "1933-07-05",
+    "ip": "160.221.103.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject much site issue value information spring picture. White bed others also.\nFriend well expert point customer arrive name. If hour carry plant down event believe. Room machine thought.",
+        "bio": "Power first brother. Pick order model discussion its see growth blue."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
