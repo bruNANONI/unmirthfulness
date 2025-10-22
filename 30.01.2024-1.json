@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Jones",
+    "age": 99,
+    "address": {
+        "street": "Smith Extension",
+        "city": "Molinafort",
+        "state": "Rhode Island",
+        "zip": "85271"
+    },
+    "contact": {
+        "phone": "507.902.9356",
+        "servicePhone": "800057780"
+    },
+    "birthday": "1926-10-12",
+    "ip": "113.149.201.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority become anything media direction actually stage. Guess cold summer newspaper. Program finally create minute arrive.\nLast than skin agency college Mr meet. Then with whole without.",
+        "bio": "Either choose by where. Good eat sing fish administration. Daughter through people everyone type. Area moment dark physical."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
