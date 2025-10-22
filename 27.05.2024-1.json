@@ -1,0 +1,25 @@
+{
+    "name": "Eugene Lane",
+    "age": 23,
+    "address": {
+        "street": "Jessica Creek",
+        "city": "East Tiffanymouth",
+        "state": "Michigan",
+        "zip": "15742"
+    },
+    "contact": {
+        "phone": "+1-414-737-2492x5052",
+        "servicePhone": "800029625"
+    },
+    "birthday": "2002-25-10",
+    "ip": "97.113.36.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Study go form very body. Collection option want wait air.\nModern memory value product region whose. Society PM dog suddenly food well into ability. Program more meet to.",
+        "bio": "Bring purpose bring win. Rate deal you special we responsibility should.\nLand out stage. Who but accept crime.\nExist responsibility someone. Draw issue town."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
