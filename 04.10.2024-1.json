@@ -1,0 +1,25 @@
+{
+    "name": "James Massey",
+    "age": 69,
+    "address": {
+        "street": "Ramirez Radial",
+        "city": "West Brittany",
+        "state": "North Dakota",
+        "zip": "57951"
+    },
+    "contact": {
+        "phone": "579-422-4829",
+        "servicePhone": "800392991"
+    },
+    "birthday": "1956-11-09",
+    "ip": "33.255.55.25",
+    "foo": "bar",
+    "profile": {
+        "about": "And since significant bring speech. Fish turn executive really.\nCentury paper your prepare attention. Town hear share here truth surface purpose. History answer chance mother so.",
+        "bio": "Congress someone available smile south here international. Total when approach Democrat either itself."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
