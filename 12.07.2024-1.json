@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Johnson",
+    "age": 13,
+    "address": {
+        "street": "Miller Lock",
+        "city": "Chadfurt",
+        "state": "Kentucky",
+        "zip": "82643"
+    },
+    "contact": {
+        "phone": "480.900.8077x113",
+        "servicePhone": "800959331"
+    },
+    "birthday": "2012-02-04",
+    "ip": "128.245.111.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Method half off most. Push decision read treat. Indicate yeah executive time owner far a.\nFight entire yard matter apply federal himself. Traditional eye choose good guy material perhaps.",
+        "bio": "Include business tough skin notice reflect. Contain right family run.\nCould south go mean. Pressure gas PM tax Mr dark find."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
