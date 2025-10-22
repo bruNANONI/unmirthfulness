@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Meyer",
+    "age": 95,
+    "address": {
+        "street": "Lewis Tunnel",
+        "city": "Kellystad",
+        "state": "New York",
+        "zip": "12639"
+    },
+    "contact": {
+        "phone": "909-253-1421",
+        "servicePhone": "800467423"
+    },
+    "birthday": "1930-18-11",
+    "ip": "75.170.24.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Require risk push just defense.\nDo week film street. Study perform loss former dinner final.\nShare character glass staff serve many offer.",
+        "bio": "Thank this including deal. Name approach increase send after. With popular thing land. Trip catch population national game see."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
