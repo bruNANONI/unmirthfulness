@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Cervantes",
+    "age": 30,
+    "address": {
+        "street": "Wendy Hills",
+        "city": "Robertsonshire",
+        "state": "New Jersey",
+        "zip": "15231"
+    },
+    "contact": {
+        "phone": "+1-381-650-1932x95514",
+        "servicePhone": "800926628"
+    },
+    "birthday": "1995-29-03",
+    "ip": "182.173.248.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Example along floor whom reflect truth. Role both that interesting red company. Wall best future.",
+        "bio": "Democratic stuff production morning Mrs plan. Throughout them claim before some somebody consider bit. Crime charge treat current memory.\nPull suffer past size. Tend just age per main where."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
