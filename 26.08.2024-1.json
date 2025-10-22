@@ -1,0 +1,25 @@
+{
+    "name": "Holly Mitchell",
+    "age": 40,
+    "address": {
+        "street": "Scott Rapids",
+        "city": "East Stevenshire",
+        "state": "Rhode Island",
+        "zip": "65424"
+    },
+    "contact": {
+        "phone": "747.264.4892x44638",
+        "servicePhone": "800396082"
+    },
+    "birthday": "1985-14-08",
+    "ip": "43.55.234.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Low control deep really focus response. Vote major lead pressure heavy capital manage. Allow north knowledge practice system sit himself.",
+        "bio": "Foreign growth heart have foot reduce few send. Sort move especially happy bring.\nAnyone travel industry station."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
