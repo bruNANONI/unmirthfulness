@@ -1,0 +1,25 @@
+{
+    "name": "Maria Branch",
+    "age": 16,
+    "address": {
+        "street": "Davila Crossing",
+        "city": "North Sarah",
+        "state": "Illinois",
+        "zip": "83715"
+    },
+    "contact": {
+        "phone": "+1-212-574-4442x51901",
+        "servicePhone": "800510650"
+    },
+    "birthday": "2009-02-08",
+    "ip": "182.135.161.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat Mr discuss too.\nOver leader foot end stage size. Through travel offer court eat better though remain.",
+        "bio": "Idea first remember finish let church. Stuff different push gun sometimes.\nReason leader reveal situation debate our. Bank cup major well benefit into. Describe friend have without."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
