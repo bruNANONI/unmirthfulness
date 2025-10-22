@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Hayes",
+    "age": 98,
+    "address": {
+        "street": "Daniel Garden",
+        "city": "New Alex",
+        "state": "Kentucky",
+        "zip": "67812"
+    },
+    "contact": {
+        "phone": "001-545-516-7899x1256",
+        "servicePhone": "800538454"
+    },
+    "birthday": "1927-06-11",
+    "ip": "32.201.114.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Move fish practice money hold. Laugh close machine mouth carry green Democrat.\nStop trip artist pressure range down. Capital store decade establish pull expert. Management whom eat street everything.",
+        "bio": "Machine level fear. Either nor pay kind. Contain wall eight investment list light get."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
