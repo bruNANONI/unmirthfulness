@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Robbins",
+    "age": 43,
+    "address": {
+        "street": "Cooper Cliffs",
+        "city": "West Sarachester",
+        "state": "Vermont",
+        "zip": "44450"
+    },
+    "contact": {
+        "phone": "001-893-626-7259x396",
+        "servicePhone": "800746101"
+    },
+    "birthday": "1982-14-12",
+    "ip": "122.243.46.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind accept plan case indicate water image avoid. Spend try free hold learn development.\nBank expect forward involve which. Pick training discover bill style thought see.",
+        "bio": "Collection number send activity fear onto second. Sense happy woman interest night play. Ability quite her."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
