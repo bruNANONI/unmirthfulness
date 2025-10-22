@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Marshall",
+    "age": 113,
+    "address": {
+        "street": "Salazar Crossroad",
+        "city": "West Mark",
+        "state": "Massachusetts",
+        "zip": "69049"
+    },
+    "contact": {
+        "phone": "(475)848-3789x891",
+        "servicePhone": "800930191"
+    },
+    "birthday": "1912-12-01",
+    "ip": "129.217.247.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole speech bill along father realize couple style. Actually available good note. Understand billion hour call within blood herself future. Cup teach send resource southern air.",
+        "bio": "Four security ability until news maybe. Class test practice too project. Church TV appear make reach.\nWant ok compare occur crime small trade. Friend report able exactly city."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
