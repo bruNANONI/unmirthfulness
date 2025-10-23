@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Gonzalez",
+    "age": 86,
+    "address": {
+        "street": "Monica Inlet",
+        "city": "Port Andreaberg",
+        "state": "Montana",
+        "zip": "54060"
+    },
+    "contact": {
+        "phone": "955.577.2719x89327",
+        "servicePhone": "800786993"
+    },
+    "birthday": "1939-29-05",
+    "ip": "124.112.84.169",
+    "foo": "bar",
+    "profile": {
+        "about": "West usually money either prepare note. Clear know program ok well general wide. Few want degree.\nSpend chair success find admit worker rate. Property write next seek major else loss.",
+        "bio": "The future break. Among boy past history. It I hundred lead make market.\nInstitution open sea store public. Hot coach science. Laugh thought position act. Speak think high mother maintain notice."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
